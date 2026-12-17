@@ -1,0 +1,51 @@
+#EXTM3U
+#EXTINF:-1 group-title="Россия",Россия 1 HD [HD (адаптивный поток)]
+https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:-1 group-title="Россия",Россия-Культура HD [HD (адаптивный поток)]
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+#EXTINF:-1 group-title="Россия",Россия-24 1080p [1080p (заявлено в источнике)]
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8
+#EXTINF:-1 group-title="Россия",Звезда [разрешение не указано]
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 group-title="Россия",Мир [разрешение не указано]
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1 group-title="Региональные",Архыз 24 HD [HD по имени потока]
+https://live.mediacdn.ru/sr1/arhis24/playlist_hdhigh.m3u8
+#EXTINF:-1 group-title="Региональные",Башкортостан 24 HD [HD по имени потока]
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
+#EXTINF:-1 group-title="Региональные",Астрахань 24 [разрешение не указано]
+https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
+#EXTINF:-1 group-title="Региональные",Белгород 24 [разрешение не указано]
+http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
+#EXTINF:-1 group-title="Региональные",Ветта 24 [разрешение не указано]
+http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
+#EXTINF:-1 group-title="Региональные",Запад 24 [HD по имени потока]
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8
+#EXTINF:-1 group-title="Региональные",Крым 24 [разрешение не указано]
+https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
+#EXTINF:-1 group-title="Региональные",Нижний Новгород 24 [разрешение не указано]
+https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
+#EXTINF:-1 group-title="Региональные",Самара 24 [HD по имени потока]
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/samara/samara24-hd/index.m3u8
+#EXTINF:-1 group-title="Региональные",Саратов 24 [разрешение не указано]
+https://saratov24.tv/online/playlist.php
+#EXTINF:-1 group-title="Региональные",Тольятти 24 1080p [1080p по URL]
+https://tvtogliatti24.ru/hls/live1080/index.m3u8
+#EXTINF:-1 group-title="Региональные",Урал 24 HD [HD по имени потока]
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
+#EXTINF:-1 group-title="Региональные",Якутия 24 [разрешение не указано]
+https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
+#EXTINF:-1 group-title="Русскоязычные международные",RT Д Русский [разрешение не указано]
+https://hls.rt.com/hls/rtdru.m3u8
+#EXTINF:-1 group-title="Русскоязычные международные",CGTN Русский [разрешение не указано]
+https://news.cgtn.com/resource/live/russian/cgtn-r.m3u8
+#EXTINF:-1 group-title="Россия",Спас [разрешение не указано]
+https://spas.mediacdn.ru/cdn/spas/playlist.m3u8
+#EXTINF:-1 group-title="Россия",Че [разрешение не указано]
+https://cdn4.skygo.mn/live/disk1/Che/HLSv3-FTA/Che.m3u8
+#EXTINF:-1 group-title="Россия",Смотрим: Мелодрамы [адаптивный поток]
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-02.smil/playlist.m3u8
+#EXTINF:-1 group-title="Россия",Смотрим: Тайны [адаптивный поток]
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-07.smil/playlist.m3u8
+#EXTINF:-1 group-title="Россия",Смотрим: Честный детектив [адаптивный поток]
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
